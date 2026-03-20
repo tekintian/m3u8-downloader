@@ -1,0 +1,18 @@
+# config/tasks.yaml
+tasks:
+  - url: "https://1080p.huyall.com/play/hls/egJLLEGd/index.m3u8"
+    output: "download/video1.ts"
+    options:
+      threads: 16
+      no_verify: false
+      overwrite: false
+      strict: false
+  
+  - url: "https://example.com/video2"
+    output: "download/video2.ts"
+    options:
+      threads: 8
+  
+  - url: "https://sdtlsc.com/video3"
+    options:
+      threads: 10

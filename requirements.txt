@@ -1,0 +1,24 @@
+# 核心依赖
+PyQt5==5.15.11
+aiohttp==3.13.3
+m3u8==6.0.0
+pycryptodome==3.23.0
+urllib3==2.6.3
+
+# 打包工具
+pyinstaller==6.3.0
+
+# 系统工具
+psutil==6.1.1
+
+# aiohttp 依赖（自动安装，但列出以明确版本）
+yarl==1.23.0
+aiosignal==1.4.0
+attrs==25.4.0
+frozenlist==1.8.0
+multidict==6.7.1
+idna==3.11
+aiohappyeyeballs==2.6.1
+propcache==0.4.1
+typing_extensions==4.15.0
+future==1.0.0
